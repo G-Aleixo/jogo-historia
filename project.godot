@@ -24,12 +24,17 @@ SavingSystem="*uid://cr33s4f0rlp4r"
 MainUi="*uid://xekhu1avbjhq"
 StateSystem="*uid://su8ncb05ibjg"
 FollowSystem="*uid://cad85flwav65n"
+ECS="*uid://dfqwl5njvdnmq"
 
 [display]
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/stretch/scale_mode="integer"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/gecs/plugin.cfg")
 
 [input]
 
