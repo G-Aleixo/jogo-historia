@@ -10,4 +10,4 @@ func process(entities: Array[Entity], components: Array, delta: float) -> void:
 	for entity in entities:
 		var velocity_comp = entity.get_component(C_Velocity) as C_Velocity
 		
-		velocity_comp.velocity = direction * entity.get_component(C_Input).speed * delta
+		velocity_comp.velocity = direction * entity.get_component(C_Input).speed
