@@ -6,7 +6,6 @@ extends HBoxContainer
 var is_shown := false
 
 func _ready() -> void:
-	save_button.pressed.connect(_on_save_button_pressed)
 	exit_button.pressed.connect(_on_exit_button_pressed)
 
 func _process(_delta: float) -> void:
@@ -17,9 +16,6 @@ func _process(_delta: float) -> void:
 			StateSystem.game_state = StateSystem.GameState.GAME_MENU
 		elif StateSystem.game_state == StateSystem.GameState.GAME_MENU:
 			visible = false
-
-func _on_save_button_pressed():
-	SavingSystem.save_save()
 
 func _on_exit_button_pressed():
 	get_tree().quit()

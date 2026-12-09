@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://de22ygcq1s1wv"]
+
+[ext_resource type="Script" uid="uid://ct4qb1p3q4g50" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://cdu5tlyk72uu4" path="res://addons/gecs/ecs/world.gd" id="2_0xm2m"]
+[ext_resource type="Script" uid="uid://b3vi2ingux88g" path="res://addons/gecs/lib/system_group.gd" id="3_1bvp3"]
+[ext_resource type="Script" uid="uid://b3ldjlc6d5q25" path="res://systems/physics/s_character_body_2d.gd" id="4_lquwl"]
+[ext_resource type="Script" uid="uid://c5dwu851rhlm" path="res://systems/input/s_player_movement.gd" id="5_lquwl"]
+
+[node name="Main" type="Node2D" unique_id=1125704746]
+script = ExtResource("1_ig7tw")
+
+[node name="World" type="Node" parent="." unique_id=1984769918]
+script = ExtResource("2_0xm2m")
+entity_nodes_root = NodePath("../Entities")
+system_nodes_root = NodePath("../Systems")
+metadata/_custom_type_script = "uid://cdu5tlyk72uu4"
+
+[node name="Systems" type="Node" parent="." unique_id=727351073]
+
+[node name="physics" type="Node" parent="Systems" unique_id=1587230609]
+script = ExtResource("3_1bvp3")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
+
+[node name="S_CharacterBody2D" type="Node" parent="Systems/physics" unique_id=849971132]
+script = ExtResource("4_lquwl")
+group = &"physics"
+metadata/_custom_type_script = "uid://b3ldjlc6d5q25"
+
+[node name="input" type="Node" parent="Systems" unique_id=1609364031]
+script = ExtResource("3_1bvp3")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
+
+[node name="S_PlayerMovement" type="Node" parent="Systems/input" unique_id=1256960850]
+script = ExtResource("5_lquwl")
+metadata/_custom_type_script = "uid://c5dwu851rhlm"
+
+[node name="Entities" type="Node" parent="." unique_id=147487571]

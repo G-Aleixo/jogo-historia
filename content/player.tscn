@@ -1,17 +1,35 @@
 [gd_scene format=3 uid="uid://b7hwum0o7xpta"]
 
-[ext_resource type="Texture2D" uid="uid://mbjue7x6224u" path="res://content/sprites/ma_boy.png" id="1_8qxma"]
-[ext_resource type="Script" uid="uid://ni060ut8n32r" path="res://content/player.gd" id="1_bdb1y"]
+[ext_resource type="Script" uid="uid://dlk2gyy1ecqim" path="res://content/e_player.gd" id="1_8qxma"]
+[ext_resource type="Script" uid="uid://b6k13gc2m4e5s" path="res://addons/gecs/ecs/component.gd" id="2_8m47k"]
+[ext_resource type="Script" uid="uid://bdx2wgihdnhn5" path="res://systems/physics/c_transform.gd" id="3_eqhej"]
+[ext_resource type="Script" uid="uid://wfknhe2sb6uv" path="res://systems/physics/c_velocity.gd" id="4_523fv"]
+[ext_resource type="Texture2D" uid="uid://dswivf2io6lti" path="res://content/icon.svg" id="4_eqhej"]
+[ext_resource type="Script" uid="uid://cnlblittjyfje" path="res://systems/input/c_input.gd" id="5_ikl5e"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_bdb1y"]
-size = Vector2(14, 14)
+[sub_resource type="Resource" id="Resource_ikl5e"]
+script = ExtResource("5_ikl5e")
+metadata/_custom_type_script = "uid://cnlblittjyfje"
 
-[node name="Player" type="CharacterBody2D" unique_id=634734251]
-script = ExtResource("1_bdb1y")
+[sub_resource type="Resource" id="Resource_u6nty"]
+script = ExtResource("3_eqhej")
+metadata/_custom_type_script = "uid://bdx2wgihdnhn5"
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=169054890]
-texture = ExtResource("1_8qxma")
+[sub_resource type="Resource" id="Resource_b0xc8"]
+script = ExtResource("4_523fv")
+metadata/_custom_type_script = "uid://wfknhe2sb6uv"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1688632415]
-position = Vector2(0, 9)
-shape = SubResource("RectangleShape2D_bdb1y")
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_523fv"]
+size = Vector2(128, 128)
+
+[node name="Player" type="Node2D" unique_id=422805512]
+script = ExtResource("1_8qxma")
+component_resources = Array[ExtResource("2_8m47k")]([SubResource("Resource_ikl5e"), SubResource("Resource_u6nty"), SubResource("Resource_b0xc8")])
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=455371574]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=873687552]
+shape = SubResource("RectangleShape2D_523fv")
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1622033608]
+texture = ExtResource("4_eqhej")

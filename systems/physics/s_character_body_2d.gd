@@ -1,0 +1,16 @@
+class_name S_CharacterBody2D
+extends System
+
+func query() -> QueryBuilder:
+	return q.with_all([C_Transform, C_Velocity])
+
+func process(entities: Array[Entity], components: Array, delta: float) -> void:
+	for entity in entities:
+		var velocity_comp: C_Velocity = entity.get_component(C_Velocity)
+		var character_body := entity.get_node("CharacterBody2D") as CharacterBody2D
+		character_body.velocity = velocity_comp.velocity
+		
+		character_body.move_and_slide()
+		
+		var transform_comp: C_Transform = entity.get_component(C_Transform)
+		transform_comp.transform = character_body.global_transform
