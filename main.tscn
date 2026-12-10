@@ -21,7 +21,7 @@ metadata/_custom_type_script = "uid://cdu5tlyk72uu4"
 script = ExtResource("3_1bvp3")
 metadata/_custom_type_script = "uid://b3vi2ingux88g"
 
-[node name="S_CharacterBody2D" type="Node" parent="Systems/physics" unique_id=849971132]
+[node name="CharacterBody2DSystem" type="Node" parent="Systems/physics" unique_id=849971132]
 script = ExtResource("4_lquwl")
 group = &"physics"
 metadata/_custom_type_script = "uid://b3ldjlc6d5q25"
@@ -30,8 +30,9 @@ metadata/_custom_type_script = "uid://b3ldjlc6d5q25"
 script = ExtResource("3_1bvp3")
 metadata/_custom_type_script = "uid://b3vi2ingux88g"
 
-[node name="S_PlayerMovement" type="Node" parent="Systems/input" unique_id=1256960850]
+[node name="PlayerMovementSystem" type="Node" parent="Systems/input" unique_id=1256960850]
 script = ExtResource("5_lquwl")
+group = &"input"
 metadata/_custom_type_script = "uid://c5dwu851rhlm"
 
 [node name="Entities" type="Node" parent="." unique_id=147487571]

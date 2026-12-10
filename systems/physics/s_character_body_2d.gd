@@ -1,4 +1,4 @@
-class_name S_CharacterBody2D
+class_name CharacterBody2DSystem
 extends System
 
 func query() -> QueryBuilder:
