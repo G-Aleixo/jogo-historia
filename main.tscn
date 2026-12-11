@@ -7,6 +7,9 @@
 [ext_resource type="Script" uid="uid://iiqm16bvpwrq" path="res://systems/debug/s_error_detection.gd" id="5_7mycd"]
 [ext_resource type="Script" uid="uid://c5dwu851rhlm" path="res://systems/input/s_player_movement.gd" id="5_lquwl"]
 [ext_resource type="Script" uid="uid://di77eg4iday38" path="res://systems/interaction/s_mouse_detection.gd" id="7_272bh"]
+[ext_resource type="Script" uid="uid://bn0r0cab8o6kn" path="res://systems/interaction/s_interaction_range.gd" id="8_5vw27"]
+[ext_resource type="Script" uid="uid://cc3sleah2p5o0" path="res://systems/interaction/s_interaction_selection.gd" id="9_kek77"]
+[ext_resource type="Script" uid="uid://cy3xq5shtv117" path="res://systems/interaction/s_interaction.gd" id="10_4c57u"]
 
 [node name="Main" type="Node2D" unique_id=1125704746]
 script = ExtResource("1_ig7tw")
@@ -50,5 +53,19 @@ metadata/_custom_type_script = "uid://c5dwu851rhlm"
 script = ExtResource("7_272bh")
 group = &"input"
 metadata/_custom_type_script = "uid://di77eg4iday38"
+
+[node name="InteractionRangeSystem" type="Node" parent="Systems/input" unique_id=869694885]
+script = ExtResource("8_5vw27")
+group = &"input"
+metadata/_custom_type_script = "uid://bn0r0cab8o6kn"
+
+[node name="InteractionSelectionSystem" type="Node" parent="Systems/input" unique_id=1601471360]
+script = ExtResource("9_kek77")
+group = &"input"
+metadata/_custom_type_script = "uid://cc3sleah2p5o0"
+
+[node name="InteractionSystem" type="Node" parent="Systems/input" unique_id=871855149]
+script = ExtResource("10_4c57u")
+metadata/_custom_type_script = "uid://cy3xq5shtv117"
 
 [node name="Entities" type="Node" parent="." unique_id=147487571]

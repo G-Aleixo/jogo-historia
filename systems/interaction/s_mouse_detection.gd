@@ -44,4 +44,3 @@ func process(entities: Array[Entity], components: Array, delta: float) -> void:
 				closest_distance = distance
 				hovered = target
 		interaction.hovered_entity = hovered
-		print(hovered)
