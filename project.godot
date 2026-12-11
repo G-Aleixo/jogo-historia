@@ -22,6 +22,7 @@ CameraController="*uid://bjlnfaufvaxl2"
 MainUi="*uid://xekhu1avbjhq"
 StateSystem="*uid://su8ncb05ibjg"
 ECS="*uid://dfqwl5njvdnmq"
+Helpers="*uid://yq5vq77mehn7"
 
 [display]
 

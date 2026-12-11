@@ -10,11 +10,16 @@ func _ready() -> void:
 	var player: Player = PLAYER_SCENE.instantiate()
 	
 	ECS.world.add_entity(player)
+	
+	var interactible = preload("res://content/simple_interactible.tscn").instantiate()
+	
+	ECS.world.add_entity(interactible)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	if ECS.world:
 		ECS.process(delta, "input")
+		ECS.process(delta, "debug")
 
 func _physics_process(delta: float) -> void:
 	if ECS.world:

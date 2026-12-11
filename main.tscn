@@ -4,7 +4,9 @@
 [ext_resource type="Script" uid="uid://cdu5tlyk72uu4" path="res://addons/gecs/ecs/world.gd" id="2_0xm2m"]
 [ext_resource type="Script" uid="uid://b3vi2ingux88g" path="res://addons/gecs/lib/system_group.gd" id="3_1bvp3"]
 [ext_resource type="Script" uid="uid://b3ldjlc6d5q25" path="res://systems/physics/s_character_body_2d.gd" id="4_lquwl"]
+[ext_resource type="Script" uid="uid://iiqm16bvpwrq" path="res://systems/debug/s_error_detection.gd" id="5_7mycd"]
 [ext_resource type="Script" uid="uid://c5dwu851rhlm" path="res://systems/input/s_player_movement.gd" id="5_lquwl"]
+[ext_resource type="Script" uid="uid://di77eg4iday38" path="res://systems/interaction/s_mouse_detection.gd" id="7_272bh"]
 
 [node name="Main" type="Node2D" unique_id=1125704746]
 script = ExtResource("1_ig7tw")
@@ -26,6 +28,15 @@ script = ExtResource("4_lquwl")
 group = &"physics"
 metadata/_custom_type_script = "uid://b3ldjlc6d5q25"
 
+[node name="debug" type="Node" parent="Systems" unique_id=2022609840]
+script = ExtResource("3_1bvp3")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
+
+[node name="ErrorDetectionSystem" type="Node" parent="Systems/debug" unique_id=1204613020]
+script = ExtResource("5_7mycd")
+group = &"debug"
+metadata/_custom_type_script = "uid://iiqm16bvpwrq"
+
 [node name="input" type="Node" parent="Systems" unique_id=1609364031]
 script = ExtResource("3_1bvp3")
 metadata/_custom_type_script = "uid://b3vi2ingux88g"
@@ -34,5 +45,10 @@ metadata/_custom_type_script = "uid://b3vi2ingux88g"
 script = ExtResource("5_lquwl")
 group = &"input"
 metadata/_custom_type_script = "uid://c5dwu851rhlm"
+
+[node name="MouseDetectionSystem" type="Node" parent="Systems/input" unique_id=1535496209]
+script = ExtResource("7_272bh")
+group = &"input"
+metadata/_custom_type_script = "uid://di77eg4iday38"
 
 [node name="Entities" type="Node" parent="." unique_id=147487571]
