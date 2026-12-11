@@ -25,8 +25,6 @@ func process(entities: Array[Entity], components: Array, delta: float) -> void:
 		interaction.selected_entity = target
 		print("selected ", target)
 
-
-
 func distance_squared(player: Player, entity: Entity):
 	return player.get_component(C_Transform).transform.origin.distance_squared_to(
 		entity.get_component(C_Transform).transform.origin

@@ -61,7 +61,6 @@ metadata/_custom_type_script = "uid://bn0r0cab8o6kn"
 
 [node name="InteractionSelectionSystem" type="Node" parent="Systems/input" unique_id=1601471360]
 script = ExtResource("9_kek77")
-group = &"input"
 metadata/_custom_type_script = "uid://cc3sleah2p5o0"
 
 [node name="InteractionSystem" type="Node" parent="Systems/input" unique_id=871855149]
