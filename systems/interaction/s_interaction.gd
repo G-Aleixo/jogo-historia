@@ -14,6 +14,4 @@ func process(entities: Array[Entity], components: Array, delta: float) -> void:
 		if selected == null:
 			continue
 		
-		#TODO: make this less shit
-		# another system should get this and run the appropriate action
-		cmd.add_component(entity, C_InteractMarker.new())
+		EventBus.publish(InteractionRequested.new(entity, selected))

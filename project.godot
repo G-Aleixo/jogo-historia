@@ -23,6 +23,7 @@ MainUi="*uid://xekhu1avbjhq"
 StateSystem="*uid://su8ncb05ibjg"
 ECS="*uid://dfqwl5njvdnmq"
 Helpers="*uid://yq5vq77mehn7"
+EventBus="*uid://cn7sn40y5nue1"
 
 [display]
 
