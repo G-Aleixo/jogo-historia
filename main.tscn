@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://bn0r0cab8o6kn" path="res://systems/interaction/s_interaction_range.gd" id="8_5vw27"]
 [ext_resource type="Script" uid="uid://cc3sleah2p5o0" path="res://systems/interaction/s_interaction_selection.gd" id="9_kek77"]
 [ext_resource type="Script" uid="uid://cy3xq5shtv117" path="res://systems/interaction/s_interaction.gd" id="10_4c57u"]
+[ext_resource type="Script" uid="uid://cs5c8lsoctw8" path="res://systems/camera/s_camera_follow.gd" id="10_efxa6"]
 
 [node name="Main" type="Node2D" unique_id=1125704746]
 script = ExtResource("1_ig7tw")
@@ -30,15 +31,6 @@ metadata/_custom_type_script = "uid://b3vi2ingux88g"
 script = ExtResource("4_lquwl")
 group = &"physics"
 metadata/_custom_type_script = "uid://b3ldjlc6d5q25"
-
-[node name="debug" type="Node" parent="Systems" unique_id=2022609840]
-script = ExtResource("3_1bvp3")
-metadata/_custom_type_script = "uid://b3vi2ingux88g"
-
-[node name="ErrorDetectionSystem" type="Node" parent="Systems/debug" unique_id=1204613020]
-script = ExtResource("5_7mycd")
-group = &"debug"
-metadata/_custom_type_script = "uid://iiqm16bvpwrq"
 
 [node name="input" type="Node" parent="Systems" unique_id=1609364031]
 script = ExtResource("3_1bvp3")
@@ -68,5 +60,25 @@ metadata/_custom_type_script = "uid://cc3sleah2p5o0"
 script = ExtResource("10_4c57u")
 group = &"input"
 metadata/_custom_type_script = "uid://cy3xq5shtv117"
+
+[node name="CameraFollowSystem" type="Node" parent="Systems/input" unique_id=1542957410 node_paths=PackedStringArray("camera")]
+script = ExtResource("10_efxa6")
+camera = NodePath("Camera2D")
+metadata/_custom_type_script = "uid://cs5c8lsoctw8"
+
+[node name="Camera2D" type="Camera2D" parent="Systems/input/CameraFollowSystem" unique_id=1915357008]
+
+[node name="debug" type="Node" parent="Systems/input" unique_id=2022609840]
+script = ExtResource("3_1bvp3")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
+
+[node name="ErrorDetectionSystem" type="Node" parent="Systems/input/debug" unique_id=1204613020]
+script = ExtResource("5_7mycd")
+group = &"debug"
+metadata/_custom_type_script = "uid://iiqm16bvpwrq"
+
+[node name="render" type="Node" parent="Systems" unique_id=865939670]
+script = ExtResource("3_1bvp3")
+metadata/_custom_type_script = "uid://b3vi2ingux88g"
 
 [node name="Entities" type="Node" parent="." unique_id=147487571]

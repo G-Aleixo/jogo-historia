@@ -18,7 +18,6 @@ config/icon="res://content/icon.svg"
 
 [autoload]
 
-CameraController="*uid://bjlnfaufvaxl2"
 MainUi="*uid://xekhu1avbjhq"
 StateSystem="*uid://su8ncb05ibjg"
 ECS="*uid://dfqwl5njvdnmq"

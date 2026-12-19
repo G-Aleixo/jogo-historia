@@ -20,6 +20,7 @@ func _process(delta: float) -> void:
 	if ECS.world:
 		ECS.process(delta, "input")
 		ECS.process(delta, "debug")
+		ECS.process(delta, "render")
 		
 		EventBus.clear()
 
