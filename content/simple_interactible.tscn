@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://bdx2wgihdnhn5" path="res://systems/physics/c_transform.gd" id="3_7kxma"]
 [ext_resource type="Script" uid="uid://oe5wlk8n4ffg" path="res://systems/interaction/c_interactible.gd" id="4_12m3v"]
 [ext_resource type="Script" uid="uid://cwk0j5sqsu34n" path="res://systems/interaction/c_highlight.gd" id="5_7kxma"]
+[ext_resource type="Script" uid="uid://2ck7yywklo07" path="res://systems/debug/c_interactible_print.gd" id="6_12m3v"]
 
 [sub_resource type="Resource" id="Resource_pq3gp"]
 script = ExtResource("3_7kxma")
@@ -19,12 +20,17 @@ metadata/_custom_type_script = "uid://oe5wlk8n4ffg"
 script = ExtResource("5_7kxma")
 metadata/_custom_type_script = "uid://cwk0j5sqsu34n"
 
+[sub_resource type="Resource" id="Resource_ycdy4"]
+script = ExtResource("6_12m3v")
+to_print = "WORKING!"
+metadata/_custom_type_script = "uid://2ck7yywklo07"
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2i0da"]
 size = Vector2(32, 32)
 
 [node name="SimpleInteractible" type="Node" unique_id=129266538]
 script = ExtResource("1_pq3gp")
-component_resources = Array[ExtResource("2_gjah5")]([SubResource("Resource_pq3gp"), SubResource("Resource_tbr01"), SubResource("Resource_5vw27")])
+component_resources = Array[ExtResource("2_gjah5")]([SubResource("Resource_pq3gp"), SubResource("Resource_tbr01"), SubResource("Resource_5vw27"), SubResource("Resource_ycdy4")])
 metadata/_custom_type_script = "uid://cl6glf45pcrns"
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1909782609]
